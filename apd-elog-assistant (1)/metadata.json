@@ -1,0 +1,8 @@
+{
+  "name": "APD ELOG Assistant",
+  "description": "Professional tool for scanning officer record images and formatting them into ELOG standardized entries.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
